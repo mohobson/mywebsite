@@ -1,0 +1,9 @@
+# Netlify: old project pages forward to where that work lives now
+/giftexchange         /giftbird.html   301
+/giftexchange.html    /giftbird.html   301
+/portfoliodashboard       /stonklab.html   301
+/portfoliodashboard.html  /stonklab.html   301
+/socialsite           /#earlier        301
+/socialsite.html      /#earlier        301
+/marketdata           /#earlier        301
+/marketdata.html      /#earlier        301
