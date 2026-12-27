@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StonkLab | Mo Hobson</title>
+<meta name="description" content="A dashboard for my own investments: what I own, whether I’m balanced, what’s trending and what to do this month.">
+<link rel="canonical" href="https://www.mohobson.com/stonklab.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StonkLab | Mo Hobson">
+<meta property="og:description" content="A dashboard for my own investments: what I own, whether I’m balanced, what’s trending and what to do this month.">
+<meta property="og:url" content="https://www.mohobson.com/stonklab.html">
+<meta property="og:image" content="https://www.mohobson.com/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="on-ink">
+
+<header class="site-header">
+  <a class="site-name" href="./">Mo Hobson</a>
+  <nav aria-label="Main">
+    <a href="giftbird.html">GiftBird</a>
+    <a href="stonklab.html" aria-current="page">StonkLab</a>
+    <a href="./#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<div class="wrap row bottom project-intro">
+  <div class="stack" style="--gap: 20px">
+    <img src="images/stonklab/mark.svg" alt="" width="76" height="76">
+    <h1>StonkLab</h1>
+  </div>
+  <div class="stack">
+    <p class="lead">A dashboard for my own investments. I open it with four questions, and each one has a screen.</p>
+    <p class="note">StonkLab is private because it connects to my brokerage account. The holdings and prices shown here are made up.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap questions">
+    <div class="full">
+      <img class="screen" src="images/stonklab/dashboard.webp" width="2960" height="1480" alt="The dashboard: portfolio totals above a sortable table of holdings">
+      <div class="row">
+        <h2 class="section-title">What do I own?</h2>
+        <p>Holdings come from Schwab, with the same stock in two accounts combined into one row. Yahoo Finance fills in sector, dividend yield and valuation. One button hides the totals when someone’s looking over my shoulder.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="stack">
+        <h2 class="section-title">Am I balanced?</h2>
+        <p>Each sector’s share of the portfolio sits next to how that sector’s fund has performed, from one day to one year. It’s easy to see when one good run has tipped the scales.</p>
+      </div>
+      <img class="screen" src="images/stonklab/sectors.webp" width="2360" height="1320" loading="lazy" alt="Sector allocation bars above a table of sector returns">
+    </div>
+    <div class="row flip">
+      <div class="stack">
+        <h2 class="section-title">What’s trending?</h2>
+        <p>A year of prices for every stock, with 50-day and 200-day averages. Filters narrow the wall of charts to the ones that just crossed.</p>
+      </div>
+      <img class="screen" src="images/stonklab/charts.webp" width="2360" height="1320" loading="lazy" alt="A grid of price charts with moving averages">
+    </div>
+    <div class="row">
+      <div class="stack">
+        <h2 class="section-title">What should I do this month?</h2>
+        <p>I draft trades for each account and watch the cash and sector mix change before I place anything. Once I’ve made the trades, the plan locks and becomes a record.</p>
+      </div>
+      <img class="screen planner" src="images/stonklab/planner.webp" width="2360" height="1960" loading="lazy" alt="The trade planner, with account balances above a list of draft trades">
+    </div>
+  </div>
+</section>
+
+<section class="on-blush">
+  <div class="wrap row background">
+    <div class="stack">
+      <h2 class="section-title">Where it started</h2>
+      <p>First came a script that emailed me charts every trading day. Then a Flask dashboard put my holdings on one page. You can still see <a href="https://github.com/mohobson/MyPortfolio">that version’s code</a>.</p>
+      <p>StonkLab is the 2026 rebuild. It brings the charts and the dashboard together and adds the trade planner.</p>
+    </div>
+    <div class="stack">
+      <h2 class="section-title">Under the hood</h2>
+      <p>An Angular front end, an ASP.NET Core API with PostgreSQL, and a small Python service for market data. It runs in Docker on hardware I look after, reachable only from my own devices.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="on-berry">
+  <div class="wrap next">
+    <a href="./">Back to home</a>
+    <a href="giftbird.html">Next project: GiftBird</a>
+  </div>
+</footer>
+
+</body>
+</html>
