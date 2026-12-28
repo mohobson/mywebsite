@@ -247,6 +247,7 @@ h2 + .entry { border-top: 2px solid var(--wine); }
 .tour { display: flex; flex-direction: column; gap: clamp(48px, 6vw, 80px); }
 .tour > .row { --basis: 300px; }
 .tour .row > .screen { flex: 1.8 1 460px; width: 100%; height: auto; border-radius: 10px; }
+.tour .row > .demo { flex: 1.2 1 400px; width: 100%; max-width: 560px; height: auto; border-radius: 10px; }
 .tour .row > .beside-phone { flex: 1.6 1 380px; }
 .tour .row > .phone { flex: 1 1 240px; }
 .phone-shot { width: 100%; max-width: 300px; height: auto; margin: 0 auto; border-radius: 22px; }

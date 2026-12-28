@@ -1,6 +1,6 @@
 // The name draw on the GiftBird page. Couples are 0-1, 2-3 and 4-5, so a
 // person's partner is always their own number with the last bit flipped.
-const names = ['Dana', 'Theo', 'Priya', 'Marcus', 'Elena', 'Jonah'];
+const names = ['Shawn', 'Galileo Humpkins', 'Longbranch Pennywhistle', 'Mrs. Whittlebury', 'Lavender Gooms', 'Ghee Buttersnaps'];
 const spots = [[144.2, 70.2], [275.8, 70.2], [359.6, 215.5], [293.9, 329.4], [126.1, 329.4], [60.4, 215.5]];
 const partner = (person) => person ^ 1;
 
@@ -34,11 +34,11 @@ function arrow(from, to) {
   const uy = (y2 - y1) / length;
   // Shifted sideways so two people who draw each other get two arrows.
   const point = (x, y) => `${(x - uy * 7).toFixed(1)} ${(y + ux * 7).toFixed(1)}`;
-  const tipX = x2 - ux * 43;
-  const tipY = y2 - uy * 43;
+  const tipX = x2 - ux * 53;
+  const tipY = y2 - uy * 53;
   const barb = (side) => point(tipX - ux * 11 + side * uy * 8, tipY - uy * 11 - side * ux * 8);
   const tip = point(tipX, tipY);
-  return `M${point(x1 + ux * 40, y1 + uy * 40)}L${tip}M${barb(1)}L${tip}L${barb(-1)}`;
+  return `M${point(x1 + ux * 50, y1 + uy * 50)}L${tip}M${barb(1)}L${tip}L${barb(-1)}`;
 }
 
 function show(draw) {
